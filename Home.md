@@ -4,6 +4,11 @@
 
 @fe63 — front-end side
 
+### Project milestones
+* 01/12/2017 — MVP
+* 15/12/2017 — MVP with a design
+* 01/02/2017 — beta 1
+
 ### Setup
 
 * Clone the project
