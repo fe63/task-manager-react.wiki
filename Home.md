@@ -5,9 +5,9 @@
 @fe63 — front-end side
 
 ### Project milestones
-* 01/12/2017 — MVP
-* 15/12/2017 — MVP with a design
-* 01/02/2017 — beta 1
+* 01/12/2017 — alfa 1 (mvp)
+* 15/12/2017 — alfa 2 (mvp + design)
+* 10/01/2018 — beta 1 (completed mvp)
 
 ### Setup
 
