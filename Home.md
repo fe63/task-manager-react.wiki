@@ -1,6 +1,8 @@
 # Home
 
-## Categories
+### Project contacts
+
+@fe63 — front-end side
 
 ### Setup
 
