@@ -2,7 +2,7 @@
 
 ### Project contacts
 
-@fe63 — front-end side
+Sergey Ivanov [@fe63](https://github.com/fe63) — front-end side
 
 ### Project milestones
 * 01/12/2017 — alfa 1 (mvp)
